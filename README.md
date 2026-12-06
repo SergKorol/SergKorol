@@ -50,7 +50,7 @@ Skills: Fullstack, C#, .NET, MAUI, Angular, TS/JS, Docker, Azure, DDD
 
 <div align="right">
 
-<i>Updated at: 2026-12-06 01:39:19 - by <b>[SergKorol/DevToArticlesList](https://github.com/SergKorol/DevToArticlesList)</b></i>
+<i>Updated at: 2026-12-06 13:21:22 - by <b>[SergKorol/DevToArticlesList](https://github.com/SergKorol/DevToArticlesList)</b></i>
 
 </div>
 
@@ -60,9 +60,9 @@ Skills: Fullstack, C#, .NET, MAUI, Angular, TS/JS, Docker, Azure, DDD
 
 <b>Kyiv, Ukraine - 2026-12-06</b>
 
-<img src="https://cdn.weatherapi.com/weather/64x64/night/116.png" alt="Partly Cloudy" />
+<img src="https://cdn.weatherapi.com/weather/64x64/day/113.png" alt="Sunny" />
 
-<b>Partly Cloudy</b>
+<b>Sunny</b>
 </div>
 
 <table>
@@ -109,15 +109,15 @@ Skills: Fullstack, C#, .NET, MAUI, Angular, TS/JS, Docker, Azure, DDD
 <td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png" alt="Weather Icon"></td>
 <td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png" alt="Weather Icon"></td>
 <td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/night/113.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/night/113.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/night/113.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/night/113.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/day/113.png" alt="Weather Icon"></td>
 <td><img src="https://cdn.weatherapi.com/weather/64x64/night/113.png" alt="Weather Icon"></td>
 <td><img src="https://cdn.weatherapi.com/weather/64x64/night/113.png" alt="Weather Icon"></td>
 <td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/night/119.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/night/149.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/night/149.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/night/149.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/night/149.png" alt="Weather Icon"></td>
 </tr>
 <tr><th>Condition</th>
 <td>Partly Cloudy</td>
@@ -135,67 +135,67 @@ Skills: Fullstack, C#, .NET, MAUI, Angular, TS/JS, Docker, Azure, DDD
 <td>Partly Cloudy</td>
 <td>Partly Cloudy</td>
 <td>Partly Cloudy</td>
-<td>Partly Cloudy</td>
-<td>Clear</td>
-<td>Clear</td>
-<td>Clear</td>
-<td>Clear</td>
+<td>Sunny</td>
 <td>Clear</td>
 <td>Clear</td>
 <td>Partly Cloudy</td>
-<td>Cloudy</td>
+<td>Partly Cloudy</td>
+<td>Smoky haze</td>
+<td>Smoky haze</td>
+<td>Smoky haze</td>
+<td>Smoky haze</td>
 </tr>
 <tr><th>Temperature</th>
-<td>-4.9 °C</td>
-<td>-5.1 °C</td>
+<td>-4.8 °C</td>
+<td>-5 °C</td>
 <td>-5.3 °C</td>
 <td>-5.4 °C</td>
 <td>-5.5 °C</td>
+<td>-5.4 °C</td>
+<td>-5.5 °C</td>
 <td>-5.6 °C</td>
-<td>-5.7 °C</td>
-<td>-5.9 °C</td>
-<td>-6 °C</td>
-<td>-5.7 °C</td>
+<td>-5.6 °C</td>
 <td>-5.3 °C</td>
 <td>-4.9 °C</td>
-<td>-4.6 °C</td>
-<td>-4.4 °C</td>
-<td>-4.2 °C</td>
 <td>-4.5 °C</td>
-<td>-5 °C</td>
+<td>-4.2 °C</td>
+<td>-3.9 °C</td>
+<td>-3.7 °C</td>
+<td>-4 °C</td>
+<td>-4.4 °C</td>
+<td>-4.7 °C</td>
+<td>-4.9 °C</td>
+<td>-5.1 °C</td>
 <td>-5.4 °C</td>
-<td>-5.6 °C</td>
-<td>-5.8 °C</td>
-<td>-6 °C</td>
-<td>-6 °C</td>
-<td>-6 °C</td>
-<td>-6.1 °C</td>
+<td>-5.2 °C</td>
+<td>-5.1 °C</td>
+<td>-4.9 °C</td>
 </tr>
 <tr><th>Wind</th>
-<td>7.2 kph</td>
+<td>7.6 kph</td>
 <td>6.5 kph</td>
-<td>6.1 kph</td>
+<td>5.8 kph</td>
 <td>5.4 kph</td>
 <td>5 kph</td>
-<td>4.7 kph</td>
 <td>5 kph</td>
 <td>5 kph</td>
-<td>5.4 kph</td>
+<td>5 kph</td>
+<td>5 kph</td>
 <td>4.7 kph</td>
 <td>4.3 kph</td>
 <td>3.6 kph</td>
-<td>2.9 kph</td>
-<td>1.4 kph</td>
-<td>1.1 kph</td>
-<td>1.1 kph</td>
-<td>0.7 kph</td>
-<td>1.8 kph</td>
 <td>2.5 kph</td>
-<td>2.9 kph</td>
+<td>1.4 kph</td>
+<td>0.7 kph</td>
 <td>3.6 kph</td>
-<td>4.3 kph</td>
+<td>0.4 kph</td>
+<td>1.1 kph</td>
+<td>1.8 kph</td>
+<td>2.2 kph</td>
+<td>2.9 kph</td>
+<td>4 kph</td>
 <td>5 kph</td>
-<td>6.1 kph</td>
+<td>5.8 kph</td>
 </tr>
 </table>
 
@@ -203,7 +203,7 @@ Skills: Fullstack, C#, .NET, MAUI, Angular, TS/JS, Docker, Azure, DDD
 
 <div align="right">
 
-<i>Updated at: 2026-12-06 01:39:22 - by <b>[SergKorol/WeatherForecast](https://github.com/SergKorol/WeatherForecast)</b></i>
+<i>Updated at: 2026-12-06 13:21:25 - by <b>[SergKorol/WeatherForecast](https://github.com/SergKorol/WeatherForecast)</b></i>
 
 </div>
 
