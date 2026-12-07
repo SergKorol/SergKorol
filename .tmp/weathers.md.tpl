@@ -3,9 +3,9 @@
 
 <b>Kyiv, Ukraine - 2026-12-07</b>
 
-<img src="https://cdn.weatherapi.com/weather/64x64/day/332.png" alt="Moderate snow" />
+<img src="https://cdn.weatherapi.com/weather/64x64/night/281.png" alt="Freezing drizzle" />
 
-<b>Moderate snow</b>
+<b>Freezing drizzle</b>
 </div>
 
 <table>
@@ -50,17 +50,17 @@
 <td><img src="https://cdn.weatherapi.com/weather/64x64/day/284.png" alt="Weather Icon"></td>
 <td><img src="https://cdn.weatherapi.com/weather/64x64/day/284.png" alt="Weather Icon"></td>
 <td><img src="https://cdn.weatherapi.com/weather/64x64/day/284.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/day/326.png" alt="Weather Icon"></td>
 <td><img src="https://cdn.weatherapi.com/weather/64x64/day/311.png" alt="Weather Icon"></td>
 <td><img src="https://cdn.weatherapi.com/weather/64x64/day/122.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/day/122.png" alt="Weather Icon"></td>
 <td><img src="https://cdn.weatherapi.com/weather/64x64/night/122.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/night/119.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/night/119.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/night/119.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/night/122.png" alt="Weather Icon"></td>
 <td><img src="https://cdn.weatherapi.com/weather/64x64/night/311.png" alt="Weather Icon"></td>
 <td><img src="https://cdn.weatherapi.com/weather/64x64/night/311.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/night/311.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/night/284.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/night/326.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/night/326.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/night/281.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/night/281.png" alt="Weather Icon"></td>
 </tr>
 <tr><th>Condition</th>
 <td>Light freezing rain</td>
@@ -76,17 +76,17 @@
 <td>Heavy freezing drizzle</td>
 <td>Heavy freezing drizzle</td>
 <td>Heavy freezing drizzle</td>
+<td>Light snow</td>
 <td>Light freezing rain</td>
 <td>Overcast</td>
 <td>Overcast</td>
 <td>Overcast</td>
-<td>Cloudy</td>
-<td>Cloudy</td>
-<td>Cloudy</td>
 <td>Light freezing rain</td>
 <td>Light freezing rain</td>
-<td>Light freezing rain</td>
-<td>Heavy freezing drizzle</td>
+<td>Light snow</td>
+<td>Light snow</td>
+<td>Freezing drizzle</td>
+<td>Freezing drizzle</td>
 </tr>
 <tr><th>Temperature</th>
 <td>-4.1 °C</td>
@@ -98,21 +98,21 @@
 <td>-3.3 °C</td>
 <td>-3.1 °C</td>
 <td>-3 °C</td>
-<td>-2.3 °C</td>
+<td>-2.4 °C</td>
 <td>-1.7 °C</td>
 <td>-1.1 °C</td>
-<td>-0.5 °C</td>
-<td>-0.1 °C</td>
-<td>0.3 °C</td>
-<td>0.2 °C</td>
-<td>0.1 °C</td>
+<td>-0.6 °C</td>
 <td>-0.2 °C</td>
-<td>-0.7 °C</td>
+<td>0.1 °C</td>
+<td>0.1 °C</td>
+<td>-0 °C</td>
+<td>-0.2 °C</td>
+<td>-0.6 °C</td>
 <td>-1 °C</td>
 <td>-1.2 °C</td>
 <td>-1.2 °C</td>
 <td>-1.2 °C</td>
-<td>-1.1 °C</td>
+<td>-1.2 °C</td>
 </tr>
 <tr><th>Wind</th>
 <td>7.2 kph</td>
@@ -124,21 +124,21 @@
 <td>9 kph</td>
 <td>9.4 kph</td>
 <td>9.7 kph</td>
-<td>10.4 kph</td>
+<td>9.7 kph</td>
 <td>10.1 kph</td>
+<td>9.4 kph</td>
+<td>9.7 kph</td>
 <td>10.4 kph</td>
-<td>10.8 kph</td>
-<td>11.2 kph</td>
 <td>11.5 kph</td>
+<td>12.2 kph</td>
 <td>13 kph</td>
 <td>13.3 kph</td>
-<td>13.7 kph</td>
-<td>12.6 kph</td>
+<td>11.5 kph</td>
+<td>10.8 kph</td>
+<td>10.1 kph</td>
+<td>11.2 kph</td>
+<td>11.9 kph</td>
 <td>12.2 kph</td>
-<td>11.9 kph</td>
-<td>11.9 kph</td>
-<td>11.9 kph</td>
-<td>11.9 kph</td>
 </tr>
 </table>
 
@@ -146,6 +146,6 @@
 
 <div align="right">
 
-<i>Updated at: 2026-12-07 07:57:43 - by <b>[SergKorol/WeatherForecast](https://github.com/SergKorol/WeatherForecast)</b></i>
+<i>Updated at: 2026-12-07 21:48:39 - by <b>[SergKorol/WeatherForecast](https://github.com/SergKorol/WeatherForecast)</b></i>
 
 </div>
