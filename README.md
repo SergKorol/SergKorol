@@ -50,7 +50,7 @@ Skills: Fullstack, C#, .NET, MAUI, Angular, TS/JS, Docker, Azure, DDD
 
 <div align="right">
 
-<i>Updated at: 2026-12-08 23:29:45 - by <b>[SergKorol/DevToArticlesList](https://github.com/SergKorol/DevToArticlesList)</b></i>
+<i>Updated at: 2026-12-09 11:09:55 - by <b>[SergKorol/DevToArticlesList](https://github.com/SergKorol/DevToArticlesList)</b></i>
 
 </div>
 
@@ -60,9 +60,9 @@ Skills: Fullstack, C#, .NET, MAUI, Angular, TS/JS, Docker, Azure, DDD
 
 <b>Kyiv, Ukraine - 2026-12-09</b>
 
-<img src="https://cdn.weatherapi.com/weather/64x64/night/338.png" alt="Heavy snow" />
+<img src="https://cdn.weatherapi.com/weather/64x64/day/311.png" alt="Light freezing rain" />
 
-<b>Heavy snow</b>
+<b>Light freezing rain</b>
 </div>
 
 <table>
@@ -100,21 +100,21 @@ Skills: Fullstack, C#, .NET, MAUI, Angular, TS/JS, Docker, Azure, DDD
 <td><img src="https://cdn.weatherapi.com/weather/64x64/night/338.png" alt="Weather Icon"></td>
 <td><img src="https://cdn.weatherapi.com/weather/64x64/night/338.png" alt="Weather Icon"></td>
 <td><img src="https://cdn.weatherapi.com/weather/64x64/night/338.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/night/332.png" alt="Weather Icon"></td>
 <td><img src="https://cdn.weatherapi.com/weather/64x64/night/326.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/night/326.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/day/326.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/day/326.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/day/326.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/day/326.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/day/311.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/day/311.png" alt="Weather Icon"></td>
 <td><img src="https://cdn.weatherapi.com/weather/64x64/day/368.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/day/368.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/day/326.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/day/326.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/day/311.png" alt="Weather Icon"></td>
 <td><img src="https://cdn.weatherapi.com/weather/64x64/day/311.png" alt="Weather Icon"></td>
 <td><img src="https://cdn.weatherapi.com/weather/64x64/day/311.png" alt="Weather Icon"></td>
 <td><img src="https://cdn.weatherapi.com/weather/64x64/night/122.png" alt="Weather Icon"></td>
 <td><img src="https://cdn.weatherapi.com/weather/64x64/night/122.png" alt="Weather Icon"></td>
 <td><img src="https://cdn.weatherapi.com/weather/64x64/night/311.png" alt="Weather Icon"></td>
 <td><img src="https://cdn.weatherapi.com/weather/64x64/night/311.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/night/326.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/night/368.png" alt="Weather Icon"></td>
 <td><img src="https://cdn.weatherapi.com/weather/64x64/night/326.png" alt="Weather Icon"></td>
 <td><img src="https://cdn.weatherapi.com/weather/64x64/night/326.png" alt="Weather Icon"></td>
 <td><img src="https://cdn.weatherapi.com/weather/64x64/night/326.png" alt="Weather Icon"></td>
@@ -126,76 +126,76 @@ Skills: Fullstack, C#, .NET, MAUI, Angular, TS/JS, Docker, Azure, DDD
 <td>Heavy snow</td>
 <td>Heavy snow</td>
 <td>Heavy snow</td>
+<td>Moderate snow</td>
 <td>Light snow</td>
-<td>Light snow</td>
-<td>Light snow</td>
-<td>Light snow</td>
-<td>Light snow</td>
-<td>Light snow</td>
+<td>Light freezing rain</td>
+<td>Light freezing rain</td>
 <td>Light snow showers</td>
-<td>Light snow showers</td>
+<td>Light snow</td>
+<td>Light snow</td>
+<td>Light freezing rain</td>
 <td>Light freezing rain</td>
 <td>Light freezing rain</td>
 <td>Overcast</td>
 <td>Overcast</td>
 <td>Light freezing rain</td>
 <td>Light freezing rain</td>
-<td>Light snow</td>
+<td>Light snow showers</td>
 <td>Light snow</td>
 <td>Light snow</td>
 <td>Light snow</td>
 </tr>
 <tr><th>Temperature</th>
+<td>-0 °C</td>
 <td>-0.1 °C</td>
-<td>-0.2 °C</td>
-<td>-0.2 °C</td>
-<td>-0.5 °C</td>
+<td>-0.3 °C</td>
+<td>-0.6 °C</td>
 <td>-0.9 °C</td>
-<td>-1.3 °C</td>
-<td>-1.3 °C</td>
-<td>-1.5 °C</td>
+<td>-1.1 °C</td>
+<td>-1.1 °C</td>
+<td>-1.4 °C</td>
+<td>-1.6 °C</td>
+<td>-1.8 °C</td>
 <td>-1.7 °C</td>
 <td>-1.6 °C</td>
+<td>-1.5 °C</td>
 <td>-1.4 °C</td>
 <td>-1.3 °C</td>
-<td>-1.1 °C</td>
-<td>-1 °C</td>
-<td>-0.9 °C</td>
-<td>-1.1 °C</td>
 <td>-1.4 °C</td>
-<td>-1.5 °C</td>
-<td>-1.7 °C</td>
+<td>-1.6 °C</td>
 <td>-1.9 °C</td>
+<td>-1.9 °C</td>
+<td>-1.9 °C</td>
+<td>-2 °C</td>
 <td>-2.2 °C</td>
-<td>-2.2 °C</td>
-<td>-2.2 °C</td>
-<td>-2.3 °C</td>
+<td>-2.4 °C</td>
+<td>-2.5 °C</td>
 </tr>
 <tr><th>Wind</th>
+<td>17.6 kph</td>
+<td>17.6 kph</td>
 <td>18.4 kph</td>
-<td>19.4 kph</td>
-<td>21.2 kph</td>
-<td>23.4 kph</td>
-<td>25.2 kph</td>
+<td>20.2 kph</td>
+<td>23.8 kph</td>
 <td>26.6 kph</td>
 <td>25.2 kph</td>
-<td>23 kph</td>
+<td>23.8 kph</td>
 <td>21.2 kph</td>
-<td>19.8 kph</td>
-<td>18.7 kph</td>
+<td>20.9 kph</td>
+<td>20.5 kph</td>
+<td>20.2 kph</td>
 <td>17.6 kph</td>
 <td>16.6 kph</td>
-<td>15.1 kph</td>
+<td>15.5 kph</td>
+<td>14.8 kph</td>
+<td>14.4 kph</td>
 <td>14 kph</td>
-<td>13.7 kph</td>
-<td>13 kph</td>
+<td>14.4 kph</td>
+<td>14.4 kph</td>
+<td>14.4 kph</td>
+<td>14 kph</td>
 <td>13.3 kph</td>
-<td>14.8 kph</td>
-<td>14.8 kph</td>
-<td>14.4 kph</td>
-<td>14 kph</td>
-<td>14.4 kph</td>
-<td>14 kph</td>
+<td>13 kph</td>
 </tr>
 </table>
 
@@ -203,7 +203,7 @@ Skills: Fullstack, C#, .NET, MAUI, Angular, TS/JS, Docker, Azure, DDD
 
 <div align="right">
 
-<i>Updated at: 2026-12-08 23:29:48 - by <b>[SergKorol/WeatherForecast](https://github.com/SergKorol/WeatherForecast)</b></i>
+<i>Updated at: 2026-12-09 11:09:58 - by <b>[SergKorol/WeatherForecast](https://github.com/SergKorol/WeatherForecast)</b></i>
 
 </div>
 
