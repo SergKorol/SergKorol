@@ -1,11 +1,11 @@
 <div align="center">
 <h3>Today's Weather Forecast in Kyiv</h3>
 
-<b>Kyiv, Ukraine - 2026-12-14</b>
+<b>Kyiv, Ukraine - 2026-12-15</b>
 
-<img src="https://cdn.weatherapi.com/weather/64x64/day/338.png" alt="Heavy snow" />
+<img src="https://cdn.weatherapi.com/weather/64x64/night/311.png" alt="Light freezing rain" />
 
-<b>Heavy snow</b>
+<b>Light freezing rain</b>
 </div>
 
 <table>
@@ -37,108 +37,108 @@
 <td>23:00</td>
 </tr>
 <tr><th>Weather</th>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/night/119.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/night/119.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/night/119.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/night/119.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/night/119.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/night/119.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/night/326.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/night/332.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/day/338.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/day/332.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/day/332.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/day/326.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/day/326.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/day/326.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/night/311.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/night/311.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/night/311.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/night/311.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/night/311.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/night/311.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/night/311.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/night/311.png" alt="Weather Icon"></td>
 <td><img src="https://cdn.weatherapi.com/weather/64x64/day/326.png" alt="Weather Icon"></td>
 <td><img src="https://cdn.weatherapi.com/weather/64x64/day/311.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/night/311.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/night/119.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/night/122.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/night/311.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/day/119.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/day/119.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/day/122.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/day/326.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/night/326.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/night/326.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/night/326.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/night/326.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/night/143.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/night/143.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/night/326.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/night/143.png" alt="Weather Icon"></td>
 </tr>
 <tr><th>Condition</th>
-<td>Cloudy</td>
-<td>Cloudy</td>
-<td>Cloudy</td>
-<td>Cloudy</td>
-<td>Cloudy</td>
-<td>Cloudy</td>
-<td>Light snow</td>
-<td>Moderate snow</td>
-<td>Heavy snow</td>
-<td>Moderate snow</td>
-<td>Moderate snow</td>
-<td>Light snow</td>
-<td>Light snow</td>
-<td>Light snow</td>
-<td>Light snow</td>
 <td>Light freezing rain</td>
 <td>Light freezing rain</td>
-<td>Partly Cloudy</td>
-<td>Partly Cloudy</td>
+<td>Light freezing rain</td>
+<td>Light freezing rain</td>
+<td>Light freezing rain</td>
+<td>Light freezing rain</td>
+<td>Light freezing rain</td>
+<td>Light freezing rain</td>
+<td>Light snow</td>
+<td>Light freezing rain</td>
+<td>Cloudy</td>
 <td>Partly Cloudy</td>
 <td>Partly Cloudy</td>
 <td>Cloudy</td>
 <td>Overcast</td>
-<td>Light freezing rain</td>
+<td>Light snow</td>
+<td>Light snow</td>
+<td>Light snow</td>
+<td>Light snow</td>
+<td>Light snow</td>
+<td>Mist</td>
+<td>Mist</td>
+<td>Light snow</td>
+<td>Mist</td>
 </tr>
 <tr><th>Temperature</th>
-<td>-4.4 °C</td>
-<td>-4.5 °C</td>
 <td>-4.6 °C</td>
+<td>-4.8 °C</td>
+<td>-4.9 °C</td>
+<td>-4.9 °C</td>
+<td>-4.8 °C</td>
+<td>-4.9 °C</td>
+<td>-4.9 °C</td>
 <td>-5.1 °C</td>
-<td>-5.6 °C</td>
-<td>-5.9 °C</td>
-<td>-5.4 °C</td>
-<td>-4.7 °C</td>
-<td>-4.3 °C</td>
-<td>-3.5 °C</td>
-<td>-2.7 °C</td>
-<td>-1.9 °C</td>
-<td>-1.5 °C</td>
-<td>-1.2 °C</td>
-<td>-1 °C</td>
-<td>-1.4 °C</td>
-<td>-2.1 °C</td>
+<td>-5.1 °C</td>
+<td>-4.4 °C</td>
+<td>-3.8 °C</td>
+<td>-3.2 °C</td>
+<td>-2.8 °C</td>
+<td>-2.5 °C</td>
 <td>-2.4 °C</td>
-<td>-3.1 °C</td>
-<td>-4.3 °C</td>
-<td>-5.3 °C</td>
-<td>-5.3 °C</td>
-<td>-5.1 °C</td>
-<td>-4.7 °C</td>
+<td>-2.7 °C</td>
+<td>-3.4 °C</td>
+<td>-3.4 °C</td>
+<td>-3.2 °C</td>
+<td>-3.4 °C</td>
+<td>-3.4 °C</td>
+<td>-3.4 °C</td>
+<td>-3.3 °C</td>
+<td>-3.3 °C</td>
 </tr>
 <tr><th>Wind</th>
-<td>10.4 kph</td>
-<td>11.5 kph</td>
-<td>12.2 kph</td>
-<td>11.9 kph</td>
-<td>11.2 kph</td>
-<td>9.4 kph</td>
-<td>9.4 kph</td>
 <td>9.7 kph</td>
-<td>10.8 kph</td>
-<td>10.1 kph</td>
 <td>9.7 kph</td>
-<td>9.4 kph</td>
-<td>7.6 kph</td>
-<td>7.2 kph</td>
-<td>8.3 kph</td>
-<td>8.6 kph</td>
-<td>9.4 kph</td>
-<td>11.2 kph</td>
-<td>10.4 kph</td>
-<td>9.4 kph</td>
-<td>9.4 kph</td>
+<td>9.7 kph</td>
+<td>9.7 kph</td>
+<td>9.7 kph</td>
+<td>9.7 kph</td>
 <td>9 kph</td>
-<td>8.6 kph</td>
 <td>8.3 kph</td>
+<td>7.6 kph</td>
+<td>7.9 kph</td>
+<td>7.9 kph</td>
+<td>8.3 kph</td>
+<td>7.6 kph</td>
+<td>6.8 kph</td>
+<td>6.5 kph</td>
+<td>4.7 kph</td>
+<td>4 kph</td>
+<td>3.6 kph</td>
+<td>3.6 kph</td>
+<td>4 kph</td>
+<td>4.7 kph</td>
+<td>4.7 kph</td>
+<td>4.7 kph</td>
+<td>4.3 kph</td>
 </tr>
 </table>
 
@@ -146,6 +146,6 @@
 
 <div align="right">
 
-<i>Updated at: 2026-12-14 06:22:28 - by <b>[SergKorol/WeatherForecast](https://github.com/SergKorol/WeatherForecast)</b></i>
+<i>Updated at: 2026-12-15 04:59:23 - by <b>[SergKorol/WeatherForecast](https://github.com/SergKorol/WeatherForecast)</b></i>
 
 </div>
