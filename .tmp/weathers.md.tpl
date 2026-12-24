@@ -3,9 +3,9 @@
 
 <b>Kyiv, Ukraine - 2026-12-24</b>
 
-<img src="https://cdn.weatherapi.com/weather/64x64/night/143.png" alt="Mist" />
+<img src="https://cdn.weatherapi.com/weather/64x64/night/248.png" alt="Fog" />
 
-<b>Mist</b>
+<b>Fog</b>
 </div>
 
 <table>
@@ -110,9 +110,9 @@
 <td>4.3 °C</td>
 <td>4.1 °C</td>
 <td>4 °C</td>
+<td>3.9 °C</td>
 <td>3.8 °C</td>
 <td>3.7 °C</td>
-<td>3.6 °C</td>
 </tr>
 <tr><th>Wind</th>
 <td>9.4 kph</td>
@@ -132,12 +132,12 @@
 <td>7.6 kph</td>
 <td>7.9 kph</td>
 <td>7.9 kph</td>
-<td>8.3 kph</td>
 <td>7.9 kph</td>
-<td>7.6 kph</td>
 <td>7.2 kph</td>
+<td>6.5 kph</td>
+<td>6.8 kph</td>
+<td>7.6 kph</td>
 <td>7.9 kph</td>
-<td>8.3 kph</td>
 <td>8.3 kph</td>
 </tr>
 </table>
@@ -146,6 +146,6 @@
 
 <div align="right">
 
-<i>Updated at: 2026-12-24 15:39:36 - by <b>[SergKorol/WeatherForecast](https://github.com/SergKorol/WeatherForecast)</b></i>
+<i>Updated at: 2026-12-24 21:16:02 - by <b>[SergKorol/WeatherForecast](https://github.com/SergKorol/WeatherForecast)</b></i>
 
 </div>
