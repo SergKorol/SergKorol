@@ -106,11 +106,11 @@
 <td>2.4 °C</td>
 <td>2.4 °C</td>
 <td>2.4 °C</td>
-<td>2.3 °C</td>
 <td>2.2 °C</td>
-<td>2 °C</td>
+<td>2.1 °C</td>
 <td>1.9 °C</td>
 <td>1.8 °C</td>
+<td>1.7 °C</td>
 <td>1.6 °C</td>
 <td>1.5 °C</td>
 </tr>
@@ -132,13 +132,13 @@
 <td>11.5 kph</td>
 <td>13 kph</td>
 <td>13.3 kph</td>
-<td>14 kph</td>
+<td>13.3 kph</td>
+<td>13.3 kph</td>
 <td>13.7 kph</td>
 <td>14 kph</td>
-<td>14.4 kph</td>
-<td>14 kph</td>
 <td>13.3 kph</td>
-<td>13.3 kph</td>
+<td>12.6 kph</td>
+<td>12.6 kph</td>
 </tr>
 </table>
 
@@ -146,6 +146,6 @@
 
 <div align="right">
 
-<i>Updated at: 2026-12-25 15:40:19 - by <b>[SergKorol/WeatherForecast](https://github.com/SergKorol/WeatherForecast)</b></i>
+<i>Updated at: 2026-12-25 21:17:13 - by <b>[SergKorol/WeatherForecast](https://github.com/SergKorol/WeatherForecast)</b></i>
 
 </div>
