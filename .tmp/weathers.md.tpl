@@ -3,9 +3,9 @@
 
 <b>Kyiv, Ukraine - 2026-12-26</b>
 
-<img src="https://cdn.weatherapi.com/weather/64x64/night/176.png" alt="Patchy rain nearby" />
+<img src="https://cdn.weatherapi.com/weather/64x64/night/116.png" alt="Partly Cloudy" />
 
-<b>Patchy rain nearby</b>
+<b>Partly Cloudy</b>
 </div>
 
 <table>
@@ -59,8 +59,8 @@
 <td><img src="https://cdn.weatherapi.com/weather/64x64/night/176.png" alt="Weather Icon"></td>
 <td><img src="https://cdn.weatherapi.com/weather/64x64/night/311.png" alt="Weather Icon"></td>
 <td><img src="https://cdn.weatherapi.com/weather/64x64/night/311.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/night/311.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/night/311.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png" alt="Weather Icon"></td>
 </tr>
 <tr><th>Condition</th>
 <td>Patchy rain nearby</td>
@@ -85,8 +85,8 @@
 <td>Patchy rain nearby</td>
 <td>Light freezing rain</td>
 <td>Light freezing rain</td>
-<td>Light freezing rain</td>
-<td>Light freezing rain</td>
+<td>Partly Cloudy</td>
+<td>Partly Cloudy</td>
 </tr>
 <tr><th>Temperature</th>
 <td>1.3 °C</td>
@@ -106,13 +106,13 @@
 <td>1.9 °C</td>
 <td>1.9 °C</td>
 <td>1.6 °C</td>
-<td>1.4 °C</td>
+<td>1.5 °C</td>
 <td>1.3 °C</td>
 <td>1.1 °C</td>
 <td>0.8 °C</td>
-<td>0.6 °C</td>
+<td>0.7 °C</td>
 <td>0.5 °C</td>
-<td>0.3 °C</td>
+<td>0.4 °C</td>
 </tr>
 <tr><th>Wind</th>
 <td>13 kph</td>
@@ -132,13 +132,13 @@
 <td>15.1 kph</td>
 <td>15.5 kph</td>
 <td>14.4 kph</td>
-<td>14 kph</td>
-<td>14 kph</td>
 <td>13.7 kph</td>
-<td>13.3 kph</td>
+<td>13.7 kph</td>
+<td>12.6 kph</td>
 <td>12.6 kph</td>
 <td>11.9 kph</td>
-<td>11.5 kph</td>
+<td>11.2 kph</td>
+<td>11.2 kph</td>
 </tr>
 </table>
 
@@ -146,6 +146,6 @@
 
 <div align="right">
 
-<i>Updated at: 2026-12-26 14:52:09 - by <b>[SergKorol/WeatherForecast](https://github.com/SergKorol/WeatherForecast)</b></i>
+<i>Updated at: 2026-12-26 20:05:17 - by <b>[SergKorol/WeatherForecast](https://github.com/SergKorol/WeatherForecast)</b></i>
 
 </div>
