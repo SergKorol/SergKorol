@@ -60,7 +60,7 @@
 <td><img src="https://cdn.weatherapi.com/weather/64x64/night/311.png" alt="Weather Icon"></td>
 <td><img src="https://cdn.weatherapi.com/weather/64x64/night/311.png" alt="Weather Icon"></td>
 <td><img src="https://cdn.weatherapi.com/weather/64x64/night/311.png" alt="Weather Icon"></td>
-<td><img src="https://cdn.weatherapi.com/weather/64x64/night/266.png" alt="Weather Icon"></td>
+<td><img src="https://cdn.weatherapi.com/weather/64x64/night/311.png" alt="Weather Icon"></td>
 </tr>
 <tr><th>Condition</th>
 <td>Light freezing rain</td>
@@ -86,7 +86,7 @@
 <td>Light freezing rain</td>
 <td>Light freezing rain</td>
 <td>Light freezing rain</td>
-<td>Light drizzle</td>
+<td>Light freezing rain</td>
 </tr>
 <tr><th>Temperature</th>
 <td>-0 °C</td>
@@ -106,13 +106,13 @@
 <td>0.6 °C</td>
 <td>0.6 °C</td>
 <td>0.5 °C</td>
+<td>0.2 °C</td>
+<td>0.3 °C</td>
 <td>0.4 °C</td>
 <td>0.5 °C</td>
 <td>0.6 °C</td>
 <td>0.7 °C</td>
-<td>0.8 °C</td>
-<td>0.9 °C</td>
-<td>0.9 °C</td>
+<td>0.7 °C</td>
 </tr>
 <tr><th>Wind</th>
 <td>10.4 kph</td>
@@ -132,13 +132,13 @@
 <td>6.1 kph</td>
 <td>6.1 kph</td>
 <td>5.4 kph</td>
+<td>6.1 kph</td>
+<td>6.5 kph</td>
+<td>6.1 kph</td>
+<td>6.1 kph</td>
 <td>5.4 kph</td>
-<td>5.8 kph</td>
-<td>5.4 kph</td>
-<td>5.8 kph</td>
-<td>5.4 kph</td>
-<td>5.4 kph</td>
-<td>4.3 kph</td>
+<td>5 kph</td>
+<td>3.6 kph</td>
 </tr>
 </table>
 
@@ -146,6 +146,6 @@
 
 <div align="right">
 
-<i>Updated at: 2026-12-27 15:16:44 - by <b>[SergKorol/WeatherForecast](https://github.com/SergKorol/WeatherForecast)</b></i>
+<i>Updated at: 2026-12-27 20:37:43 - by <b>[SergKorol/WeatherForecast](https://github.com/SergKorol/WeatherForecast)</b></i>
 
 </div>
